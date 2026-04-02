@@ -9,15 +9,4 @@ router.get("/getUser", Authcontroller.getUser)
 router.get("/CreateRoles", Authcontroller.CreateRoles)
 
 
-
-
-
-
-
-
-
-
-
-
-
 export default router
